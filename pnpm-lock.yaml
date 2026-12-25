@@ -19,7 +19,7 @@ overrides:
   postcss-selector-parser@<7.1.6: 7.1.7
   glob@>=9.0.0 <14.0.2: 14.0.3
   minimatch@<11.0.1: 11.0.1
-  serialize-javascript@<7.1.3: 7.1.3
+  serialize-javascript@<7.1.3: 7.1.6
   source-map-js@<1.2.2: 1.2.2
 
 importers:
@@ -4831,8 +4831,8 @@ packages:
     engines: {node: '>=10'}
     hasBin: true
 
-  serialize-javascript@7.1.3:
-    resolution: {integrity: sha512-kYEnegpAxWFjUw3dSYdSM9zVlTrsxDbsSkq/qd3B7VanqyJ+JdDy6qVyuqVGBhSfuD/rLZQEKuXsO5KZFCrVYQ==}
+  serialize-javascript@7.1.6:
+    resolution: {integrity: sha512-ig+UqQwIFgDLXrhdgJBMEvLQ7SwEDlIy7gOdt/7hhqzivcYAbh/VuAtImD0RjEr5UMO2/elTYnurrdMvZOWhRA==}
     engines: {node: '>=20.0.0'}
 
   server-fetch@1.0.10:
@@ -5194,6 +5194,7 @@ packages:
 
   tw-animate-css@1.4.0:
     resolution: {integrity: sha512-7bziOlRqH0hJx80h/3mbicLW7o8qLsH5+RaLR2t+OHM3D0JlWGODQKQ4cxbK7WlvmUxpcj6Kgu6EKqjrGFe3QQ==}
+    deprecated: Versions prior to 1.5.0 are no longer maintained. Please update to version 1.5.0+
 
   type-check@0.4.0:
     resolution: {integrity: sha512-XleUoc9uwGXqjWwXaUTZAmzMcFZ5858QA2vvx1Ur5xIcixXIP+8LnFDgRplU30us6teqdlskFfu+ae4K79Ooew==}
@@ -7509,7 +7510,7 @@ snapshots:
 
   '@rollup/plugin-terser@1.0.0(rollup@4.62.2)':
     dependencies:
-      serialize-javascript: 7.1.3
+      serialize-javascript: 7.1.6
       smob: 1.6.2
       terser: 5.48.0
     optionalDependencies:
@@ -10178,7 +10179,7 @@ snapshots:
 
   semver@7.8.5: {}
 
-  serialize-javascript@7.1.3: {}
+  serialize-javascript@7.1.6: {}
 
   server-fetch@1.0.10(undici@8.12.3):
     dependencies:
